@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+
+<body>
+  
+  <main class="container">
+    <h1>Sign In</h1>
+   
+    <form id="signin-form" autocomplete="off" novalidate>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="Your password" required />
+
+      <button type="submit" id="submit-btn">Sign In</button>
+
+      <p id="message" class="message" aria-live="polite"></p>
+    </form>
+    <small class="hint">Try: user@example.com / Password123</small>
+  </main>
+  <script src="form.js"></script>
+</body>
+
+</html>
